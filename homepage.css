@@ -1,0 +1,39 @@
+/* Public homepage only. The existing school portals retain their styling. */
+.home-page{position:relative;--landing-height:100vh;--header-height:120px;isolation:isolate}
+.home-page::before{content:"";position:absolute;inset:0 0 auto;height:var(--landing-height);min-height:690px;background:linear-gradient(110deg,rgba(24,9,37,.48),rgba(33,16,43,.22)),url('hero-classroom.webp') center center/cover no-repeat;background-color:#382146;z-index:-1;pointer-events:none}
+.home-page .top{background:rgba(22,9,32,.54);border-bottom:1px solid #ffffff1a;backdrop-filter:blur(12px);color:#fff}
+.home-page .top-inner{padding:7px 0;font-size:.74rem}
+.home-page .header{background:rgba(32,14,45,.83);backdrop-filter:blur(20px) saturate(1.15);border-bottom:1px solid #ffffff29;box-shadow:none;color:#fff}
+.home-page .nav{width:min(1420px,calc(100% - 72px));min-height:88px;gap:24px}
+.home-page .brand{gap:14px;white-space:nowrap}
+.home-page .brand .logo-mark{width:65px;height:65px;border-radius:18px;padding:4px;background:white;border:0;box-shadow:none}
+.home-page .logo-mark img{object-fit:contain}
+.home-page .school-name{font-size:clamp(1.25rem,2.1vw,1.85rem);font-weight:800;letter-spacing:-.035em}
+.home-page #navigation{gap:clamp(12px,1.7vw,26px);font-size:.94rem;font-weight:700}
+.home-page #navigation a{color:#fff;white-space:nowrap}
+.home-page #navigation a:hover,.home-page #navigation a:focus-visible{color:var(--gold)}
+.home-page .profile-link{display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid #ffffff40;border-radius:50%;width:44px;height:44px;transition:background .2s}
+.home-page .profile-link:hover{background:#ffffff1b}
+.home-page .profile-text{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.home-page .hero-face{position:relative;display:grid;align-items:center;min-height:max(570px,calc(var(--landing-height) - var(--header-height)));padding:35px 0 78px;background:transparent;color:white}
+.home-page .hero-face-wrap{display:flex;align-items:center;justify-content:center}
+.home-page .hero-panel{width:min(960px,100%);padding:clamp(36px,5vw,66px) clamp(24px,4vw,64px);text-align:center;border-radius:34px;background:linear-gradient(135deg,rgba(79,54,91,.42),rgba(24,14,40,.50));border:1px solid #ffffff45;box-shadow:0 24px 75px #10071e45;backdrop-filter:blur(17px) saturate(1.1)}
+.home-page .hero-face .eyebrow{color:#f4d58e;margin-bottom:18px}
+.home-page .hero-face h1{font:850 clamp(3rem,6vw,5.6rem)/1.06 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:-.045em;color:#fff;margin:0 0 24px;text-shadow:0 2px 18px #170c2750;text-wrap:balance}
+.home-page .hero-face p{max-width:750px;margin:0 auto 14px;color:white;font-size:clamp(1.07rem,2vw,1.5rem);line-height:1.65;font-weight:450}
+.home-page .hero-face .hero-motto{font-size:.9rem;color:#f1d28b;font-weight:700;letter-spacing:.07em}
+.home-page .center-actions{justify-content:center;align-items:center;gap:14px;margin:30px 0 0}
+.home-page .apply-btn{background:linear-gradient(110deg,#7945a3,#9a5ab9);color:white;border:1px solid #c393db70;border-radius:100px;padding:18px 40px;min-height:60px;font-size:1.05rem;box-shadow:0 12px 25px #11061f40;transition:transform .2s,background .2s}
+.home-page .apply-btn:hover{background:#67348f;transform:translateY(-2px)}
+.home-page .hero-secondary{color:white;border-color:#ffffff55;background:#ffffff0a;border-radius:100px;padding:17px 24px;font-size:.92rem}
+.home-page .hero-secondary:hover{background:#ffffff20}
+.home-page .hero-credit{position:absolute;right:24px;bottom:48px;color:#eee4f6;font-size:.68rem;background:#20132d80;padding:2px 8px;border-radius:5px}
+.home-page .value-strip{z-index:2;margin-top:-34px}
+@supports(height:100svh){.home-page{--landing-height:100svh}}
+@media(max-width:1180px){.home-page .nav{width:calc(100% - 40px);gap:15px}.home-page #navigation{gap:12px;font-size:.85rem}.home-page .school-name{font-size:1.35rem}.home-page .brand .logo-mark{width:56px;height:56px}}
+@media(max-width:960px){.home-page{--header-height:101px}.home-page .nav{min-height:70px}.home-page .menu-toggle{display:block;background:#ffffff10;border-color:#ffffff40;color:#fff}.home-page #navigation{display:none;position:absolute;top:100%;left:0;right:0;background:#2b173d;flex-direction:column;align-items:stretch;padding:12px 20px;gap:0;border-bottom:1px solid #ffffff22}.home-page #navigation.open{display:flex}.home-page #navigation a{padding:12px}.home-page .profile-link{width:auto;height:auto;border-radius:10px;justify-content:flex-start;gap:10px}.home-page .profile-text{position:static;clip-path:none;width:auto;height:auto}.home-page .hero-panel{border-radius:26px}.home-page .hero-credit{bottom:43px}}
+@media(max-width:480px){.home-page .nav{width:calc(100% - 28px)}.home-page .school-name{font-size:1.16rem}.home-page .brand{gap:9px}.home-page .brand .logo-mark{width:47px;height:47px;border-radius:12px}.home-page .top-inner{font-size:.64rem;gap:6px}.home-page .top-inner a{white-space:nowrap}.home-page .hero-face{min-height:max(550px,calc(var(--landing-height) - var(--header-height)));padding:24px 0 65px}.home-page .hero-face h1{font-size:clamp(2.35rem,10.8vw,3.3rem)}.home-page .hero-panel{padding:34px 19px}.home-page .hero-face p{font-size:1rem}.home-page .center-actions{flex-direction:column;gap:10px;margin-top:24px}.home-page .center-actions .btn{width:min(100%,245px)}.home-page .hero-credit{right:16px}}
+@media(prefers-reduced-motion:reduce){.home-page *, .home-page *::before{transition:none!important;scroll-behavior:auto!important}}
+/* Keep the image credit clear of the floating WhatsApp control. */
+.home-page .hero-credit{left:24px;right:auto}
+@media(max-width:480px){.home-page .hero-credit{left:16px;right:auto}}
